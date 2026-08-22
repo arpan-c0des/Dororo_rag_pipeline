@@ -1,0 +1,8 @@
+{
+  "sample_size": 150,
+  "retrieval_p50_ms": 25.17,
+  "retrieval_p70_ms": 25.79,
+  "retrieval_p100_ms": 94.15,
+  "grounded_ratio": 0.253,
+  "refusal_count": 112
+}
